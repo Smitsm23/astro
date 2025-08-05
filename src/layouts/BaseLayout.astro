@@ -1,0 +1,25 @@
+---
+// src/layouts/BaseLayout.astro
+
+// This import is crucial. It tells Astro to process and inject all Tailwind styles.
+import '../styles/global.css';
+
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Astro description" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<title>{title}</title>
+	</head>
+	<body class="bg-sand text-charcoal font-body">
+		<slot />
+	</body>
+</html>

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  /* Your custom colors, defined as CSS variables */
+  --color-coral: #F6A192;
+  --color-seafoam: #A6D8D4;
+  --color-sand: #FFF9F2;
+  --color-charcoal: #3A3A3A;
+  --color-navy: #4A5A6A;
+
+  /* Your custom fonts */
+  --font-family-heading: "Playfair Display", serif;
+  --font-family-body: "Lato", sans-serif;
+}
